@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nadira | Kosmetolog Gurlan</title>
+<meta name="description" content="Gurlandagi kosmetolog. Lazer epilyatsiya, mimika mushaklarini bloklash, lab filler. Yozilish uchun Directga yozing. 18+">
+<meta name="theme-color" content="#f6dfe0">
+<meta property="og:title" content="Nadira | Kosmetolog Gurlan">
+<meta property="og:description" content="Lazer epilyatsiya · Mimika · Lab filler. Yozilish uchun Directga yozing.">
+<meta property="og:image" content="avatar.jpg">
+<link rel="icon" href="avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rose-deep:#6e2c3e;
+    --rose:#9b4a5f;
+    --blush:#f6dfe0;
+    --cream:#fff8f3;
+    --gold:#b98a4e;
+    --gold-light:#e9cf9c;
+    --ink:#4a2230;
+    --serif:"Cormorant Garamond","Playfair Display",Georgia,serif;
+    --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    min-height:100vh;
+    font-family:var(--sans);
+    color:var(--ink);
+    background:
+      linear-gradient(180deg,rgba(255,244,240,.18),rgba(246,223,224,.30)),
+      url("bg.jpg") center/cover fixed,
+      linear-gradient(160deg,#fbe9e7,#f2cfd3 55%,#ecc6a6);
+    padding:clamp(20px,5vw,40px) 18px calc(36px + env(safe-area-inset-bottom));
+    display:flex;justify-content:center;
+  }
+  .wrap{width:100%;max-width:440px;display:flex;flex-direction:column;gap:18px}
+
+  /* ---------- hero ---------- */
+  .hero{text-align:center;padding-top:8px}
+  .ring{
+    width:148px;height:148px;margin:0 auto 18px;border-radius:50%;padding:4px;
+    background:conic-gradient(from 200deg,var(--gold-light),var(--gold),#f8e8c6,var(--gold),var(--gold-light));
+    box-shadow:0 10px 34px rgba(155,74,95,.28),0 0 0 6px rgba(255,255,255,.45);
+  }
+  .ring img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:50%;border:4px solid var(--cream);display:block}
+  .eyebrow{font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500}
+  h1{
+    font-family:var(--serif);font-weight:600;font-size:clamp(46px,14vw,60px);line-height:1;
+    margin:8px 0 6px;color:var(--rose-deep);letter-spacing:.01em;
+  }
+  .tag{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--rose)}
+  .handle{display:inline-block;margin-top:8px;font-size:14.5px;letter-spacing:.08em;color:var(--gold);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(185,138,78,.5);padding-bottom:1px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+  .chips span{
+    font-size:12.5px;letter-spacing:.06em;padding:7px 14px;border-radius:99px;
+    background:rgba(255,255,255,.55);border:1px solid rgba(185,138,78,.45);color:var(--rose-deep);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  }
+
+  /* ---------- buttons ---------- */
+  .btns{display:flex;flex-direction:column;gap:12px}
+  .btn{
+    position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:12px;
+    text-decoration:none;font-weight:500;font-size:16px;letter-spacing:.03em;
+    padding:17px 22px;border-radius:18px;transition:transform .2s ease,box-shadow .2s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn svg{width:21px;height:21px;flex:none}
+  .btn:active{transform:scale(.985)}
+  .btn.primary{
+    color:#fff;background:linear-gradient(135deg,#8d3b52,#b25a70 55%,#c98a6d);
+    box-shadow:0 12px 26px rgba(141,59,82,.35),inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .btn.primary::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.38) 50%,transparent 65%);
+    transform:translateX(-120%);animation:shine 4.5s ease-in-out infinite;
+  }
+  @keyframes shine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+  .btn.glass{
+    color:var(--rose-deep);background:rgba(255,255,255,.58);
+    border:1px solid rgba(185,138,78,.55);
+    box-shadow:0 8px 20px rgba(110,44,62,.10);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  }
+  @media (hover:hover){.btn:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(110,44,62,.22)}}
+
+  /* ---------- cards ---------- */
+  .card{
+    background:rgba(255,250,246,.72);border:1px solid rgba(185,138,78,.4);border-radius:24px;
+    padding:26px 22px;box-shadow:0 14px 36px rgba(110,44,62,.12);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  }
+  .card h2{
+    font-family:var(--serif);font-weight:600;font-size:32px;text-align:center;color:var(--rose-deep);
+    line-height:1.1;
+  }
+  .orn{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);margin:8px 0 20px;font-size:13px}
+  .orn::before,.orn::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-light))}
+  .orn::after{transform:scaleX(-1)}
+
+  details.group{border:1px solid rgba(185,138,78,.4);border-radius:16px;background:rgba(255,255,255,.5);overflow:hidden;transition:box-shadow .2s}
+  details.group + details.group{margin-top:12px}
+  details.group[open]{box-shadow:0 8px 22px rgba(110,44,62,.10);background:rgba(255,255,255,.7)}
+  details.group summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 14px;-webkit-tap-highlight-color:transparent}
+  details.group summary::-webkit-details-marker{display:none}
+  details.group summary h3{margin:0;text-align:left;font-size:17px;letter-spacing:.08em}
+  .chev{width:11px;height:11px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translateY(-2px);transition:transform .25s;flex:none}
+  details[open] .chev{transform:rotate(-135deg) translateY(-2px)}
+  details.group .body{padding:0 14px 14px;animation:open .3s ease}
+  @keyframes open{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  .group h3{
+    font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--rose);text-align:center;margin-bottom:10px;
+  }
+  .row{display:flex;align-items:baseline;gap:6px;padding:5px 0;font-size:14.5px}
+  .row .dots{flex:1;border-bottom:1.5px dotted rgba(185,138,78,.65);transform:translateY(-4px)}
+  .row b{font-weight:500;color:var(--rose-deep);white-space:nowrap}
+  .from{font-size:13px;color:var(--gold);margin-right:4px;letter-spacing:.06em}
+  .row span:first-child{flex:0 1 auto;min-width:0}
+  .row b{font-size:14px;white-space:nowrap;text-align:right;flex:none}
+  .row .dots{min-width:8px}
+  .row b.ask{font-weight:400;font-style:italic;color:var(--gold);font-size:14px}
+  .gnote{margin-top:6px;text-align:center;font-size:12.5px;line-height:1.45;color:#8a5d6a}
+
+  .ask-btn{width:100%;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:9px;font:500 14.5px var(--sans);letter-spacing:.02em;color:#fff;border:0;cursor:pointer;padding:13px 16px;border-radius:14px;background:linear-gradient(135deg,#8d3b52,#b25a70 60%,#c98a6d);box-shadow:0 8px 18px rgba(141,59,82,.28)}
+  .ask-btn svg{width:18px;height:18px}
+  .ask-btn:active{transform:scale(.985)}
+  .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,30px);opacity:0;pointer-events:none;max-width:88%;text-align:center;font-size:14px;line-height:1.45;color:#fff;background:rgba(110,44,62,.94);padding:13px 18px;border-radius:14px;box-shadow:0 10px 26px rgba(0,0,0,.25);transition:.3s;z-index:9}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .hint{text-align:center;font-size:13px;color:#8a5d6a;margin:-8px 0 14px}
+  .note{margin-top:22px;text-align:center;font-size:14px;line-height:1.55;color:#7a4a58}
+
+  .info{text-align:center}
+  .info .line{display:flex;align-items:flex-start;justify-content:center;gap:10px;font-size:16px;line-height:1.5;margin-top:6px}
+  .info svg{width:19px;height:19px;flex:none;margin-top:3px;color:var(--gold)}
+  .maptabs{display:flex;gap:6px;justify-content:center;margin-top:16px}
+  .maptabs button{font:500 13px var(--sans);letter-spacing:.04em;padding:7px 18px;border-radius:99px;border:1px solid rgba(185,138,78,.55);background:rgba(255,255,255,.55);color:var(--rose-deep);cursor:pointer}
+  .maptabs button.on{background:linear-gradient(135deg,#8d3b52,#b25a70);color:#fff;border-color:transparent}
+  .mapframe{margin-top:10px;border-radius:16px;overflow:hidden;border:1px solid rgba(185,138,78,.5);box-shadow:0 8px 20px rgba(110,44,62,.12)}
+  .mapframe iframe{display:block;width:100%;height:105px;border:0}
+  .maps{display:flex;gap:10px;margin-top:16px}
+  .maps .btn{flex:1;padding:12px 10px;font-size:14px;border-radius:14px;gap:8px}
+  .maps .btn svg{width:18px;height:18px}
+  .wish{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--rose);margin-top:18px}
+  footer{text-align:center;font-size:12px;color:#8a5d6a;letter-spacing:.08em;padding-top:4px}
+
+  /* ---------- entrance ---------- */
+  .wrap > *{opacity:0;transform:translateY(14px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+  .wrap > *:nth-child(2){animation-delay:.12s}
+  .wrap > *:nth-child(3){animation-delay:.24s}
+  .wrap > *:nth-child(4){animation-delay:.36s}
+  .wrap > *:nth-child(5){animation-delay:.48s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    .wrap > *{animation:none;opacity:1;transform:none}
+    .btn.primary::after{animation:none}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <div class="ring"><img src="avatar.jpg" alt="Nadira, kosmetolog"></div>
+    <div class="eyebrow">Kosmetolog · Gurlan</div>
+    <h1>Nadira</h1>
+    <p class="tag">Go‘zallik shu yerdan boshlanadi</p>
+    <a class="handle" href="https://www.instagram.com/nb.kosmetolog.gurlan/" rel="noopener">@nb.kosmetolog.gurlan</a>
+    <div class="chips"><span>Lazer epilyatsiya</span><span>Mimika</span><span>Lab filler</span><span>18+</span></div>
+  </header>
+
+  <nav class="btns" aria-label="Bog‘lanish">
+    <a class="btn primary" href="https://ig.me/m/nb.kosmetolog.gurlan" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor"/></svg>
+      Instagram Directga yozish
+    </a>
+    <a class="btn glass" href="https://t.me/kosmetolog_nb" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 4.5 2.8 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.9 1.6.4l2.6-2.4 4.6 3.4c.6.4 1.4.1 1.6-.6l3-14.2c.2-.9-.7-1.6-1.5-1.3Z"/><path d="m7.4 14.9 9.6-6.2"/></svg>
+      Telegram
+    </a>
+    <a class="btn glass" href="tel:+998995792149">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.2l1.6 4-2 1.4a11 11 0 0 0 6.8 6.8l1.4-2 4 1.6V19a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>
+      Qo‘ng‘iroq qilish
+    </a>
+  </nav>
+
+  <section class="card" aria-labelledby="narx">
+    <h2 id="narx">Narxlar</h2>
+    <div class="orn">✦</div>
+    <p class="hint">Kerakli bo‘limni bosing</p>
+
+    <details class="group">
+      <summary><h3>Lazer epilyatsiya</h3><span class="chev" aria-hidden="true"></span></summary>
+      <div class="body">
+      <div class="row"><span>Yuz</span><span class="dots"></span><b>250 000 so‘m</b></div>
+      <div class="row"><span>Qo‘ltiq</span><span class="dots"></span><b>200 000 so‘m</b></div>
+      <div class="row"><span>Qo‘l</span><span class="dots"></span><b>250 000 so‘m</b></div>
+      <div class="row"><span>Qo‘l (to‘liq)</span><span class="dots"></span><b>350 000 so‘m</b></div>
+      <div class="row"><span>Oyoq</span><span class="dots"></span><b>300 000 so‘m</b></div>
+      <div class="row"><span>Oyoq (to‘liq)</span><span class="dots"></span><b>400 000 so‘m</b></div>
+      <div class="row"><span>Bikini</span><span class="dots"></span><b>250 000 so‘m</b></div>
+      <div class="row"><span>Chuqur bikini</span><span class="dots"></span><b>300 000 so‘m</b></div>
+      <div class="row"><span>Qorin</span><span class="dots"></span><b>150 000 so‘m</b></div>
+      <div class="row"><span>Orqa</span><span class="dots"></span><b>200 000 so‘m</b></div>
+      <div class="row"><span>Bo‘yin</span><span class="dots"></span><b>150 000 so‘m</b></div>
+      <div class="row"><span>Butun tana · chegirmada</span><span class="dots"></span><b>900 000 so‘m</b></div>
+      <p class="gnote">Muolajadan 12 soat yoki 1 kun oldin ustara bilan tozalash shart.</p>
+        <button class="ask-btn" type="button" data-topic="Lazer epilyatsiya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.6A8 8 0 1 1 21 12Z"/></svg>Shu haqida Directda so‘rash</button>
+      </div>
+    </details>
+
+    <details class="group">
+      <summary><h3>Yuz parvarishi</h3><span class="chev" aria-hidden="true"></span></summary>
+      <div class="body">
+      <div class="row"><span>Yuz tozalash</span><span class="dots"></span><b>250 000 – 400 000 so‘m</b></div>
+      <div class="row"><span>Akne davolash</span><span class="dots"></span><b>200 000 – 800 000 so‘m</b></div>
+      <div class="row"><span>Pigmentatsiyani davolash</span><span class="dots"></span><b>300 000 so‘mdan</b></div>
+      <div class="row"><span>Terini namlash</span><span class="dots"></span><b>200 000 so‘mdan</b></div>
+      <div class="row"><span>Lazer shlifovka (chandiq, akne izi)</span><span class="dots"></span><b>600 000 so‘m</b></div>
+      <p class="gnote">Yuz tozalash narxi teri turiga, pigmentatsiya yosh va pigment turiga qarab belgilanadi.</p>
+        <button class="ask-btn" type="button" data-topic="Yuz parvarishi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.6A8 8 0 1 1 21 12Z"/></svg>Shu haqida Directda so‘rash</button>
+      </div>
+    </details>
+
+    <details class="group">
+      <summary><h3>Inyeksion muolajalar</h3><span class="chev" aria-hidden="true"></span></summary>
+      <div class="body">
+      <div class="row"><span>Mimika mushaklarini bloklash</span><span class="dots"></span><b>600 000 – 900 000 so‘m</b></div>
+      <div class="row"><span>Full Face (yuz, bo‘yin, bosh)</span><span class="dots"></span><b>2 000 000 so‘m</b></div>
+      <div class="row"><span>Lab filleri 0,5 ml</span><span class="dots"></span><b>330 000 – 600 000 so‘m</b></div>
+      <div class="row"><span>Poli-sut kislotasi</span><span class="dots"></span><b class="ask">narxi maslahatda</b></div>
+      <div class="row"><span>Ko‘z osti preparatlari</span><span class="dots"></span><b class="ask">narxi maslahatda</b></div>
+      <div class="row"><span>Mualliflik kokteyllari</span><span class="dots"></span><b class="ask">narxi maslahatda</b></div>
+      <p class="gnote">Full Face muolajasiga sovg‘a: ispan kokteyli.</p>
+        <button class="ask-btn" type="button" data-topic="Inyeksion muolajalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.6A8 8 0 1 1 21 12Z"/></svg>Shu haqida Directda so‘rash</button>
+      </div>
+    </details>
+
+    <details class="group">
+      <summary><h3>Iplar bilan lifting</h3><span class="chev" aria-hidden="true"></span></summary>
+      <div class="body">
+      <div class="row"><span>Mono ip · chegirmada</span><span class="dots"></span><b>50 000 so‘m</b></div>
+      <div class="row"><span>Ko‘z osti ipi · chegirmada</span><span class="dots"></span><b>50 000 so‘m</b></div>
+        <button class="ask-btn" type="button" data-topic="Iplar bilan lifting"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.6A8 8 0 1 1 21 12Z"/></svg>Shu haqida Directda so‘rash</button>
+      </div>
+    </details>
+
+    <details class="group">
+      <summary><h3>Boshqa xizmatlar</h3><span class="chev" aria-hidden="true"></span></summary>
+      <div class="body">
+      <div class="row"><span>Soch mezoterapiyasi</span><span class="dots"></span><b>300 000 – 1 000 000 so‘m</b></div>
+      <div class="row"><span>Lipolitiklar</span><span class="dots"></span><b>300 000 – 800 000 so‘m</b></div>
+      <div class="row"><span>Iyak lipolizi</span><span class="dots"></span><b class="ask">narxi maslahatda</b></div>
+      <div class="row"><span>Tatuaj / permanentni lazer bilan olib tashlash</span><span class="dots"></span><b>200 000 so‘m</b></div>
+      <div class="row"><span>Kegel kreslosi</span><span class="dots"></span><b>150 000 so‘m</b></div>
+      <p class="gnote">Lipolitiklar narxi soha va hajmga qarab.</p>
+        <button class="ask-btn" type="button" data-topic="Boshqa xizmatlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.6A8 8 0 1 1 21 12Z"/></svg>Shu haqida Directda so‘rash</button>
+      </div>
+    </details>
+
+    <p class="note">Aniq narx va miqdor maslahatdan keyin aytiladi.<br>Yozilish uchun Directga yozing. Muolajalar 18 yoshdan.</p>
+  </section>
+
+  <section class="card info" aria-label="Manzil va ish vaqti">
+    <div class="line">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11.2A7 7 0 0 0 5 9.8C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.6"/></svg>
+      <span>Gurlan, Domsavit orqasi,<br>Kadastr yoni</span>
+    </div>
+    <div class="line">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+      <span>Ish vaqti: 9:00 — 21:00</span>
+    </div>
+    <div class="maptabs" role="tablist">
+      <button type="button" class="on" data-map="g" role="tab">Google</button>
+      <button type="button" data-map="y" role="tab">Yandex</button>
+    </div>
+    <div class="mapframe"><iframe id="mapif" title="Xaritada manzil" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=41.842039,60.392868&z=17&output=embed"></iframe></div>
+    <div class="maps">
+      <a class="btn glass sm" href="https://www.google.com/maps/search/?api=1&query=41.842039,60.392868" rel="noopener" id="gmap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11.2A7 7 0 0 0 5 9.8C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.6"/></svg>Google Maps</a>
+      <a class="btn glass sm" href="https://yandex.com/maps/?pt=60.392868,41.842039&z=17&l=map" rel="noopener" id="ymap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11.2A7 7 0 0 0 5 9.8C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.6"/></svg>Yandex Xarita</a>
+    </div>
+    <p class="wish">Sizni kutamiz ✦</p>
+  </section>
+
+  <footer>© Nadira · @nb.kosmetolog.gurlan · Gurlan · 18+</footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+  var MAPS={g:"https://maps.google.com/maps?q=41.842039,60.392868&z=17&output=embed",y:"https://yandex.com/map-widget/v1/?ll=60.392868%2C41.842039&z=17&pt=60.392868%2C41.842039%2Cpm2rdm"};
+  document.querySelectorAll(".maptabs button").forEach(function(b){b.addEventListener("click",function(){
+    document.querySelectorAll(".maptabs button").forEach(function(x){x.classList.toggle("on",x===b)});
+    document.getElementById("mapif").src=MAPS[b.getAttribute("data-map")];
+  })});
+  var IG="https://ig.me/m/nb.kosmetolog.gurlan",toast=document.getElementById("toast"),t;
+  function say(m){toast.textContent=m;toast.classList.add("show");clearTimeout(t);t=setTimeout(function(){toast.classList.remove("show")},3200)}
+  function copy(txt){
+    if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(txt);
+    return new Promise(function(ok,no){try{var a=document.createElement("textarea");a.value=txt;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();var r=document.execCommand("copy");document.body.removeChild(a);r?ok():no()}catch(e){no()}});
+  }
+  document.querySelectorAll(".ask-btn").forEach(function(b){
+    b.addEventListener("click",function(){
+      var topic=b.getAttribute("data-topic").toLowerCase();
+      var msg="Assalomu alaykum! "+topic+" bo‘yicha ma’lumot olmoqchi edim.";
+      copy(msg).then(function(){say("Xabar nusxalandi. Directda joylashtirib (paste) yuboring.")},function(){say("Directda shu haqida yozing: "+topic)});
+      setTimeout(function(){window.location.href=IG},1500);
+    });
+  });
+})();
+</script>
+</body>
+</html>
